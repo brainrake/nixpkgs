@@ -35,7 +35,7 @@ build-idris-package rec {
     description = "SDL2 binding for Idris";
     homepage = "https://github.com/steshaw/idris-sdl2";
     maintainers = with lib.maintainers; [
-      brainrape
+      brainrake
       steshaw
     ];
   };

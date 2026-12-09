@@ -18,6 +18,6 @@ build-idris-package {
     description = "Idris mapping library";
     homepage = "https://github.com/zaoqi/Mapping.idr";
     license = lib.licenses.agpl3Plus;
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }

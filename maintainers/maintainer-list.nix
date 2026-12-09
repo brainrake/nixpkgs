@@ -4316,7 +4316,7 @@
     github = "brahyerr";
     githubId = 120991075;
   };
-  brainrape = {
+  brainrake = {
     email = "martonboros@gmail.com";
     github = "brainrake";
     githubId = 302429;

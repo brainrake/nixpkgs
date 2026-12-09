@@ -24,6 +24,6 @@ build-idris-package {
     description = "Propositional logic tools, inspired by the Coq standard library";
     homepage = "https://github.com/yurrriq/idris-logic";
     license = lib.licenses.mit;
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }

@@ -21,6 +21,6 @@ build-idris-package {
     description = "Composition extras for Idris";
     homepage = "https://github.com/vmchale/composition";
     license = lib.licenses.bsd3;
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }
