@@ -21,6 +21,6 @@ build-idris-package {
     description = "van Laarhoven lenses for Idris";
     homepage = "https://github.com/HuwCampbell/idris-lens";
     license = lib.licenses.bsd3;
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }

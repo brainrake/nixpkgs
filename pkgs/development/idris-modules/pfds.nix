@@ -21,6 +21,6 @@ build-idris-package {
     description = "Purely functional data structures in Idris";
     homepage = "https://github.com/timjb/idris-pfds";
     license = lib.licenses.mit;
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }

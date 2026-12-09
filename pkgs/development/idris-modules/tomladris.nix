@@ -27,7 +27,7 @@ build-idris-package {
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
       siddharthist
-      brainrape
+      brainrake
     ];
   };
 }

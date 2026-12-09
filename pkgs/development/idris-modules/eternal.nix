@@ -28,6 +28,6 @@ build-idris-package {
     description = "Infix pipe operators and some Nat, Float, String conversions";
     homepage = "https://github.com/Heather/Control.Eternal.Idris";
     license = lib.licenses.bsd3;
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }

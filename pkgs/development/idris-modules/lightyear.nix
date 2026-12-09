@@ -23,7 +23,7 @@ build-idris-package {
     license = lib.licenses.bsd2;
     maintainers = with lib.maintainers; [
       siddharthist
-      brainrape
+      brainrake
     ];
   };
 }

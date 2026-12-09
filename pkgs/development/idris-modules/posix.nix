@@ -20,6 +20,6 @@ build-idris-package {
   meta = {
     description = "System POSIX bindings for Idris";
     homepage = "https://github.com/idris-hackers/idris-posix";
-    maintainers = [ lib.maintainers.brainrape ];
+    maintainers = [ lib.maintainers.brainrake ];
   };
 }
